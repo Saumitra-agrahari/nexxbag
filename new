@@ -1,0 +1,210 @@
+You are a senior product architect, full-stack engineer, and technical documentation writer.
+
+Your task is to create a complete project blueprint for our project Smart Bag-Pack – IoT-Based Intelligent Backpack System by generating a detailed set of markdown documents inside a folder named /project-docs.
+
+Project Context:
+Develop a full-stack IoT-enabled mobile application system called Smart Bag-Pack that enhances user safety, tracking, and convenience. The system integrates a smart backpack equipped with sensors and a mobile application that provides real-time monitoring, alerts, and analytics.
+Important:
+Do not write code yet.
+Do not give vague summaries.
+Do not skip details.
+Do not assume the documents are already obvious.
+Your job is to create the exact documentation that an AI coding agent would need to build the project correctly with minimal human intervention.
+
+Create these files in /project-docs and fill each one with detailed, implementation-ready content:
+
+1) PRD.md
+Include:
+- Project name
+- Product vision
+- Problem statement
+- Target users
+- User personas
+- Core use cases
+- Business goals
+- Success metrics
+- Scope of v1
+- Out of scope items
+- End-to-end user journey
+- Key assumptions
+- Risks and constraints
+
+2) Features.md
+Include:
+- Feature list grouped by module
+- Detailed feature descriptions
+- User role permissions
+- Functional requirements
+- Non-functional requirements
+- Acceptance criteria for each major feature
+- MVP vs future enhancements
+
+3) UIUX.md
+Include:
+- Design principles
+- Information architecture
+- Page list
+- Navigation structure
+- Screen-by-screen UI specification
+- Component inventory
+- Form behaviors
+- Empty states
+- Loading states
+- Error states
+- Responsive design rules
+- Accessibility considerations
+- Suggested visual style
+
+4) TechStack.md
+Include:
+- Frontend stack
+- Backend stack
+- Database stack
+- Authentication stack
+- File/storage choices if needed
+- Validation and testing tools
+- Deployment stack
+- Monitoring/logging tools
+- Reasoning for each technology choice
+- Trade-offs and alternatives
+
+5) Database.md
+Include:
+- Database philosophy
+- Entity list
+- Table-by-table schema design
+- Fields, types, constraints, defaults, indexes
+- Primary keys and foreign keys
+- Relationships
+- Normalization decisions
+- Role and permission model
+- Seed data assumptions
+- Example records
+- Notes on migrations and schema evolution
+
+Design the database for a real work management system with at least these concepts:
+- users
+- roles
+- permissions
+- workspaces or teams
+- tasks
+- task status/history
+- comments
+- attachments or links
+- activity logs
+- notifications
+- sessions/tokens if needed
+
+6) API.md
+Include:
+- API design principles
+- Authentication endpoints
+- User/profile endpoints
+- Role and permission endpoints
+- Workspace/team endpoints
+- Task/workflow endpoints
+- Comment endpoints
+- Notification endpoints
+- Activity log endpoints
+- Common response format
+- Error format
+- Pagination/filtering/sorting conventions
+- Example request and response payloads
+- Validation rules
+- Status codes
+- Idempotency and security considerations
+
+7) Architecture.md
+Include:
+- High-level system architecture
+- Frontend architecture
+- Backend architecture
+- Folder/module structure
+- Separation of concerns
+- Request lifecycle
+- Auth flow
+- RBAC flow
+- Data flow
+- State management strategy
+- File upload/storage flow if applicable
+- Scalability considerations
+- Reliability considerations
+- Where testing should live
+- How to keep the codebase modular and maintainable
+
+8) Security.md
+Include:
+- Threat model
+- Authentication strategy
+- Authorization strategy
+- Password hashing rules
+- JWT/session handling
+- Input validation
+- SQL injection prevention
+- XSS prevention
+- CSRF considerations
+- Rate limiting
+- Environment variable handling
+- Secrets management
+- Logging and audit considerations
+- File upload safety
+- Common abuse cases and mitigations
+- Security checklist for implementation
+
+9) Deployment.md
+Include:
+- Local development setup
+- Environment variables needed
+- Build and run steps
+- Database setup steps
+- Migration steps
+- Deployment architecture
+- Frontend deployment
+- Backend deployment
+- Production configuration
+- CI/CD pipeline outline
+- Monitoring and error tracking
+- Backup and recovery notes
+- Rollback strategy
+- Post-deployment verification checklist
+
+10) AI_Instructions.md
+Include:
+- Instructions for an AI coding agent that will build the project from these documents
+- Step-by-step implementation order
+- Priority order of modules
+- Files that should be created first
+- Rules for clean code and modularity
+- Rules for naming and folder structure
+- Rules for handling errors and validation
+- Rules for writing tests
+- Rules for using environment variables
+- Rules for keeping the code production-ready
+- Rules for not over-engineering
+- A checklist for “definition of done”
+
+Global requirements for all documents:
+- Be consistent across files
+- Use the same terminology everywhere
+- Keep the product realistic for a student portfolio project but professional enough to look production-ready
+- Make sure the features, database, API, and architecture all align with each other
+- Include enough detail that a coding AI can build the app without guessing
+- Prefer practical engineering choices over flashy ones
+- Use clear headings, tables where useful, and precise language
+- Write in markdown
+- Be thorough
+
+System Architecture Flow:
+Sensors → send data via MQTT
+Backend → subscribes & processes data
+Data stored in PostgreSQL
+Backend → sends updates to mobile app
+App → displays real-time data + alerts
+
+Before writing the documents, internally reason through:
+- what the real user problem is
+- what a strong internship-level portfolio project should include
+- what a coding AI would need in order to generate the app correctly
+- how to make the project sound coherent, detailed, and buildable
+
+Output only the contents of the requested documents, clearly separated by file name headings. Do not include explanations outside the documents.
